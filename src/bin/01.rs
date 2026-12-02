@@ -16,7 +16,7 @@ fn numbers_sorted_by_counts(input: &str) -> Vec<u64> {
         .flat_map(|i| i.parse::<u64>())
         .counts()
         .iter()
-        .sorted_by_key(|&(_k, c)| c )
+        .sorted_by_key(|&(_k, c)| c)
         .map(|(&k, _c)| k)
         .collect_vec()
 }

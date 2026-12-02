@@ -34,7 +34,12 @@ pub fn part_two(input: &str) -> Option<u64> {
 // red (r), orange (o), yellow (y), green (g), blue (b), and violet (v)
 #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Debug)]
 enum Waypoint {
-    R, O, Y, G, B, V
+    R,
+    O,
+    Y,
+    G,
+    B,
+    V,
 }
 
 impl Waypoint {
